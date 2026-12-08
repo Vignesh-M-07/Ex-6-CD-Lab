@@ -84,7 +84,8 @@ t2 = t1 - c
 
 # OUTPUT
 
-<img width="1292" height="593" alt="image" src="https://github.com/user-attachments/assets/9278122a-6982-4fcc-bca6-630fba5237da" />
+<img width="1117" height="648" alt="image" src="https://github.com/user-attachments/assets/b44b647f-28b1-4e23-add9-538dc57ce201" />
+
 
 
 # Result
